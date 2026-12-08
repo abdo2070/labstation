@@ -22,6 +22,8 @@ This is **his own build**: the simulator, the board model and the app are his wo
 
 **Live:** https://labstation-v9-web.vercel.app
 
+**Source:** this repository. Every push to `main` redeploys the live site automatically.
+
 **Locally:** the build is a static site, so open `index.html` in a browser, or serve the folder:
 
 ```bash
