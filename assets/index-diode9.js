@@ -12906,15 +12906,18 @@ function A_({ pinNum: r, name: e, stateLabel: t, topRow: n }) {
     title: `Pin ${r} (${e}): ${t}`,
     children: [
       C.jsx("span", {
-        className: `flex h-4 w-5 items-center justify-center rounded border font-mono text-[9px] font-extrabold ${i}`,
+        className: `flex items-center justify-center rounded border font-mono font-extrabold ${i}`,
+        style: { height: "26px", width: "30px", fontSize: "13px" },
         children: o,
       }),
       C.jsx("span", {
-        className: "font-mono text-[9px] font-bold text-stone-300",
+        className: "font-mono font-bold text-stone-300",
+        style: { fontSize: "12px" },
         children: r,
       }),
       C.jsx("span", {
-        className: "font-mono text-[8px] text-amber-200/90",
+        className: "font-mono text-amber-200/90",
+        style: { fontSize: "11px" },
         children: e,
       }),
     ],
@@ -12927,7 +12930,13 @@ function cT({ ic: r, diag: e }) {
     o = [1, 2, 3, 4, 5, 6, 7];
   return C.jsxs("div", {
     className:
-      "pointer-events-none w-[min(320px,calc(100vw-1.5rem))] rounded-xl border border-stone-600/90 bg-stone-950/95 p-3 text-xs shadow-2xl backdrop-blur-md",
+      "pointer-events-none rounded-xl border border-stone-600/90 bg-stone-950/95 text-xs shadow-2xl backdrop-blur-md",
+    style: {
+      width: "min(600px, calc(100vw - 1rem))",
+      maxHeight: "calc(100dvh - 1.5rem)",
+      overflowY: "auto",
+      padding: "16px",
+    },
     children: [
       C.jsxs("div", {
         className: "mb-2 flex items-start justify-between gap-2",
@@ -12938,17 +12947,20 @@ function cT({ ic: r, diag: e }) {
                 className: "flex items-center gap-1.5",
                 children: [
                   C.jsx("span", {
-                    className: "font-mono text-sm font-black text-amber-300",
+                    className: "font-mono font-black text-amber-300",
+                    style: { fontSize: "20px" },
                     children: t.packageCode,
                   }),
                   C.jsx("span", {
-                    className: "text-[11px] font-semibold text-stone-200",
+                    className: "font-semibold text-stone-200",
+                    style: { fontSize: "15px" },
                     children: t.shortTitle,
                   }),
                 ],
               }),
               C.jsxs("div", {
-                className: "text-[10px] text-stone-400",
+                className: "text-stone-400",
+                style: { fontSize: "12px" },
                 children: [
                   "BB",
                   r.stripIndex,
@@ -12964,7 +12976,8 @@ function cT({ ic: r, diag: e }) {
             ],
           }),
           C.jsx("span", {
-            className: `shrink-0 rounded-md px-2 py-0.5 text-[10px] font-bold ${n === "powered" ? "bg-emerald-950 text-emerald-300 border border-emerald-600/70" : n === "reversed" ? "bg-red-600 text-white animate-pulse flex items-center gap-1" : "bg-stone-800 text-stone-300 border border-stone-600"}`,
+            style: { fontSize: "12px", padding: "4px 9px" },
+            className: `shrink-0 rounded-md font-bold ${n === "powered" ? "bg-emerald-950 text-emerald-300 border border-emerald-600/70" : n === "reversed" ? "bg-red-600 text-white animate-pulse flex items-center gap-1" : "bg-stone-800 text-stone-300 border border-stone-600"}`,
             children:
               n === "powered"
                 ? "Powered"
@@ -12984,7 +12997,8 @@ function cT({ ic: r, diag: e }) {
           "rounded-lg border border-stone-700 bg-stone-900/90 px-2 py-2",
         children: [
           C.jsx("div", {
-            className: "grid grid-cols-7 gap-1",
+            className: "grid grid-cols-7",
+            style: { gap: "6px" },
             children: i.map((l) => {
               const u = e == null ? void 0 : e.pins[l];
               return C.jsx(
@@ -13001,7 +13015,8 @@ function cT({ ic: r, diag: e }) {
           }),
           C.jsxs("div", {
             className:
-              "relative my-1.5 flex h-5 items-center justify-center rounded border border-stone-600 bg-stone-950",
+              "relative my-1.5 flex items-center justify-center rounded border border-stone-600 bg-stone-950",
+            style: { height: "26px" },
             children: [
               C.jsx("div", {
                 className:
@@ -13009,13 +13024,15 @@ function cT({ ic: r, diag: e }) {
               }),
               C.jsxs("span", {
                 className:
-                  "font-mono text-[10px] tracking-widest text-stone-400",
+                  "font-mono tracking-widest text-stone-400",
+                style: { fontSize: "12px" },
                 children: ["● NOTCH LEFT • ", t.packageCode],
               }),
             ],
           }),
           C.jsx("div", {
-            className: "grid grid-cols-7 gap-1",
+            className: "grid grid-cols-7",
+            style: { gap: "6px" },
             children: o.map((l) => {
               const u = e == null ? void 0 : e.pins[l];
               return C.jsx(
@@ -13034,7 +13051,8 @@ function cT({ ic: r, diag: e }) {
       }),
       C.jsxs("div", {
         className:
-          "mt-1.5 flex items-center justify-between text-[10px] text-stone-400",
+          "mt-1.5 flex items-center justify-between text-stone-400",
+        style: { fontSize: "12px", flexWrap: "wrap", rowGap: "4px", columnGap: "8px" },
         children: [
           C.jsxs("span", {
             children: [
@@ -13759,7 +13777,7 @@ function gT({
       he &&
         C.jsx("div", {
           className:
-            "pointer-events-none fixed inset-0 z-50 flex items-start justify-center p-3 pt-[150px] landscape:pt-12",
+            "pointer-events-none fixed inset-0 z-50 flex items-center justify-center p-2",
           children: C.jsxs("div", {
             className: "pointer-events-auto relative",
             children: [
